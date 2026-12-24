@@ -5,7 +5,7 @@ Pages written with [jfx2web](https://github.com/jfx2web/jfx2web), to look at and
 - `pages`: a counter, hello world, a task list, and a gallery of the common controls
 - `own-component`: a star rating, written outside the library as described in [how to write a component](https://github.com/jfx2web/jfx2web/blob/main/docs/write-a-component.md)
 
-Install `jfx2web` and `components` first (`mvn install` in each), then `bash check.sh`: it builds the pages into `pages/target/web` and `own-component/target/web` and runs their checks in Chrome.
+The library comes as a snapshot from Maven Central. `mvn package` builds everything. `bash check.sh` (offline, with `jfx2web` and `components` installed by `mvn install`) builds the pages into `pages/target/web` and `own-component/target/web` and runs their checks in Chrome.
 
 ## Licence
 
