@@ -1,10 +1,10 @@
 package rating;
 
-import static luvsfx.Fx.*;
-import static luvsfx.Look.*;
-import static luvsfx.Rule.rule;
+import static jfx2web.css.Fx.*;
+import static jfx2web.css.Look.*;
+import static jfx2web.css.Rule.rule;
 
-import luvsfx.Rule;
+import jfx2web.css.Rule;
 
 /** The colours are JavaFX's own names, so the stars follow the theme's base colour. */
 final class RatingCss {

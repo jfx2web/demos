@@ -13,7 +13,7 @@
         <web.dir>${project.build.directory}/web</web.dir>
     </properties>
     <dependencies>
-        <dependency><groupId>io.github.luvml</groupId><artifactId>jfx2web</artifactId><version>0.1-SNAPSHOT</version></dependency>
+        <dependency><groupId>io.github.jfx2web</groupId><artifactId>jfx2web</artifactId><version>0.1-SNAPSHOT</version></dependency>
         <dependency><groupId>org.teavm</groupId><artifactId>teavm-classlib</artifactId><version>${teavm.version}</version><scope>provided</scope></dependency>
         <dependency><groupId>org.teavm</groupId><artifactId>teavm-jso</artifactId><version>${teavm.version}</version><scope>provided</scope></dependency>
         <dependency><groupId>org.teavm</groupId><artifactId>teavm-jso-apis</artifactId><version>${teavm.version}</version><scope>provided</scope></dependency>
