@@ -3,9 +3,11 @@
 Pages written with [jfx2web](https://github.com/jfx2web/jfx2web), to look at and to copy from. They use the library as any app does. To see them: https://jfx2web.github.io
 
 - `pages`: a counter, hello world, a task list, and a gallery of the common controls
-- `own-component`: a star rating, written outside the library as described in [how to write a component](https://github.com/jfx2web/jfx2web/blob/main/docs/write-a-component.md)
+- `own-component`: a star rating, a drawn bar and an effect, written outside the library as described in [how to write a component](https://github.com/jfx2web/jfx2web/blob/main/docs/write-a-component.md)
 
 The library comes as a snapshot from Maven Central. `mvn package` builds everything. `bash check.sh` (offline, with `jfx2web` and `components` installed by `mvn install`) builds the pages into `pages/target/web` and `own-component/target/web` and runs their checks in Chrome.
+
+JavaFX's own samples are in [ensemble](https://github.com/jfx2web/ensemble).
 
 ## Licence
 
