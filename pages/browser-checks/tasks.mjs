@@ -27,7 +27,7 @@ const enter = () => ev(`document.querySelector('#app input.text-field').dispatch
 const row = t => `[...document.querySelectorAll('#app ul.list-view > li')].find(li => li.querySelector('.title').textContent === ${JSON.stringify(t)})`;
 const tick = t => ev(`${row(t)}.querySelector('input[type=checkbox]').click()`);
 const remove = t => ev(`${row(t)}.querySelector('button.remove').click()`);
-const filter = v => ev(`(() => { const s = document.querySelector('#app select.choice-box'); s.value = String(['All','Open','Done'].indexOf(${JSON.stringify(v)})); s.dispatchEvent(new Event('change', {bubbles: true})); })()`);
+const filter = v => ev(`(() => { const s = document.querySelector('#app .choice-box > select'); s.value = String(['All','Open','Done'].indexOf(${JSON.stringify(v)})); s.dispatchEvent(new Event('change', {bubbles: true})); })()`);
 let fails = 0;
 const check = async (what, want) => {
   await sleep(60);

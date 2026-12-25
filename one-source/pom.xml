@@ -47,6 +47,7 @@
                             <targetDirectory>${project.build.directory}/web</targetDirectory>
                             <targetFileName>people.js</targetFileName>
                             <jsModuleType>UMD</jsModuleType>
+                            <asyncEnabled>true</asyncEnabled> <!-- for showAndWait -->
                             <minifying>true</minifying>
                             <optimizationLevel>ADVANCED</optimizationLevel>
                         </configuration>
