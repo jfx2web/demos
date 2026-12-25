@@ -8,5 +8,6 @@
     <modules>
         <module>pages</module>
         <module>own-component</module>
+        <!-- one-source is a project of its own: mvn package -Pweb in its folder -->
     </modules>
 </project>
