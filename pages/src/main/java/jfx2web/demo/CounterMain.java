@@ -1,5 +1,7 @@
 package jfx2web.demo;
 
+import jfx2web.Live;
+
 import static luvml.A.*;
 import static luvml.E.*;
 import static jfx2web.Bind.*;

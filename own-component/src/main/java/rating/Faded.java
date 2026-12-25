@@ -1,15 +1,17 @@
 package rating;
 
+import javafx.scene.effect.Effect;
+
 import javafx.beans.property.*;
-import jfx2web.Effect;
+import javafx.scene.effect.Effect;
 
 /** An effect of one's own: less colour, by a share of 0 to 1. */
 public class Faded extends Effect {
     final DoubleProperty share = new SimpleDoubleProperty(this, "share", 0.5);
 
-    public Faded() { follow(share); }
+    public Faded() { web_follow(share); }
 
-    @Override protected String own() { return filter("grayscale(" + share.get() + ")"); }
+    @Override protected String web_own() { return web_filter("grayscale(" + share.get() + ")"); }
 
     public final DoubleProperty shareProperty() { return share; }
 }

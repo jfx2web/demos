@@ -1,5 +1,11 @@
 package rating;
 
+import javafx.scene.Node;
+import javafx.scene.control.Control;
+import jfx2web.Bind;
+import jfx2web.Slot;
+import jfx2web.Theme;
+
 import static luvml.A.*;
 import static luvml.E.*;
 import static luvml.Frags.*;
@@ -23,13 +29,13 @@ public class Rating extends Control {
         Theme.needs("rating", RatingCss::rules);
         Theme.always("rating-pop", RatingCss.POP);
         caption.addListener((o, was, now) -> after.show(now));
-        hold(after);
+        web_hold(after);
     }
 
-    @Override protected List<? extends Node> inside() { return List.of(after); }
+    @Override public List<? extends Node> web_inside() { return List.of(after); }
 
     @Override
-    protected MutableElement_I<?> render() {
+    protected MutableElement_I<?> web_render() {
         var stars = frags();
         for (var i = 1; i <= max; i++) {
             var star = i;
@@ -37,7 +43,7 @@ public class Rating extends Control {
         }
         return div(attr("role", "slider"), attr("aria-valuemin", "0"), attr("aria-valuemax", String.valueOf(max)), Bind.attr("aria-valuenow", rating),
             Bind.attr("tabindex", disableProperty().map(d -> d ? "-1" : "0")), Bind.pseudoClass("empty", rating.isEqualTo(0)),
-            onkeydown(this::key), stars, after.fragment());
+            onkeydown(this::key), stars, after.web_fragment());
     }
 
     private void rate(int stars) {

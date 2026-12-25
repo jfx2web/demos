@@ -1,5 +1,12 @@
 package jfx2web.demo;
 
+import javafx.scene.control.CheckBox;
+import javafx.scene.control.ChoiceBox;
+import javafx.scene.control.Label;
+import javafx.scene.control.TextArea;
+import javafx.scene.control.TextField;
+import javafx.scene.layout.VBox;
+
 import javafx.collections.FXCollections;
 import jfx2web.*;
 

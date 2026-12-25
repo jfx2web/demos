@@ -1,5 +1,12 @@
 package rating;
 
+import javafx.scene.control.Button;
+import javafx.scene.control.Label;
+import javafx.scene.input.MouseEvent;
+import javafx.scene.layout.VBox;
+import jfx2web.Live;
+import jfx2web.Theme;
+
 import jfx2web.*;
 
 /** The component in a page, used as any other. */

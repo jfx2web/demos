@@ -2,6 +2,8 @@ package jfx2web.demo;
 
 import jfx2web.Theme;
 
+import jfx2web.Theme;
+
 /** The hello world unchanged, in JavaFX's modena look. ?base=3a3f44 at the end of the address draws it from another base colour. */
 public final class ModenaMain {
     public static void main(String[] args) {
