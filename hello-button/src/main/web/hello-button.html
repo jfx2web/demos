@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello world with a button: jfx2web</title>
+<link rel="icon" href="../favicon.png">
+<style>body { font: 16px/1.5 system-ui, sans-serif; margin: 32px auto; max-width: 720px; padding: 0 16px } pre { background: #f4f6f8; padding: 12px 16px; border-radius: 8px; overflow: auto; font-size: 14px } iframe { border: 1px solid #d5dae0; border-radius: 8px; width: 300px; height: 100px }</style>
+</head>
+<body>
+<h1>Hello world with a button</h1>
+<iframe src="hello-button-app.html" title="The app, running"></iframe>
+<p>This is a JavaFX app, and this is its whole source. The same file runs on the desktop with OpenJFX. Its script is 195 KB, or 74 KB compressed, with JavaFX's properties and its modena look inside.</p>
+<pre>
+package hello;
+
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.scene.control.*;
+import javafx.scene.layout.VBox;
+import javafx.stage.Stage;
+
+public class HelloButton extends Application {
+    public static void main(String[] args) { launch(args); }
+
+    @Override
+    public void start(Stage stage) {
+        var button = new Button("Say 'Hello World'");
+        var label = new Label();
+        button.setOnAction(e -&gt; label.setText("Hello World!"));
+        stage.setScene(new Scene(new VBox(10, button, label), 300, 100));
+        stage.show();
+    }
+}
+</pre>
+<p><a href="hello-button-app.html">The app alone</a> · <a href="https://github.com/jfx2web/demos/tree/main/hello-button">Its project</a> · <a href="../">All demos</a></p>
+</body>
+</html>
